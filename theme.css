@@ -1,0 +1,33 @@
+
+body {
+  background: url('https://cf.geekdo-images.com/imagepage/img/zGVJaK9S2PBcrplJArQ9crUoHCg=/fit-in/900x600/filters:no_upscale():strip_icc()/pic4458123.jpg') no-repeat center center fixed;
+  background-size: cover;
+  font-family: 'Garamond', serif;
+  color: #2d2a26;
+  padding: 2rem;
+}
+
+h1 {
+  font-family: 'Papyrus', fantasy;
+  color: #3e341c;
+  text-align: center;
+}
+
+button {
+  background-color: #5a7f4b;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #46663b;
+}
+
+input, select {
+  border-radius: 4px;
+  padding: 6px;
+  border: 1px solid #aaa;
+}
